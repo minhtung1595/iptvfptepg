@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="Custom-EPG">
+
+  <!-- VTV1 -->
+  <channel id="vtv1">
+    <display-name>VTV1</display-name>
+  </channel>
+  <programme start="20250831060000 +0700" stop="20250831070000 +0700" channel="vtv1">
+    <title>Thời sự sáng</title>
+    <desc>Bản tin Thời sự buổi sáng.</desc>
+  </programme>
+  <programme start="20250831070000 +0700" stop="20250831080000 +0700" channel="vtv1">
+    <title>Phim truyện</title>
+    <desc>Phim Việt Nam - Tập 15.</desc>
+  </programme>
+
+  <!-- VTV3 -->
+  <channel id="vtv3">
+    <display-name>VTV3</display-name>
+  </channel>
+  <programme start="20250831080000 +0700" stop="20250831090000 +0700" channel="vtv3">
+    <title>360° Thể thao</title>
+    <desc>Tin tức thể thao tổng hợp.</desc>
+  </programme>
+  <programme start="20250831090000 +0700" stop="20250831103000 +0700" channel="vtv3">
+    <title>Phim truyện Hàn Quốc</title>
+    <desc>Bộ phim tâm lý tình cảm Hàn Quốc.</desc>
+  </programme>
+
+  <!-- HTV7 -->
+  <channel id="htv7">
+    <display-name>HTV7</display-name>
+  </channel>
+  <programme start="20250831100000 +0700" stop="20250831113000 +0700" channel="htv7">
+    <title>Show truyền hình</title>
+    <desc>Chương trình giải trí hấp dẫn.</desc>
+  </programme>
+  <programme start="20250831113000 +0700" stop="20250831120000 +0700" channel="htv7">
+    <title>Phim truyện Trung Quốc</title>
+    <desc>Bộ phim cổ trang Trung Quốc.</desc>
+  </programme>
+
+  <!-- HTV9 -->
+  <channel id="htv9">
+    <display-name>HTV9</display-name>
+  </channel>
+  <programme start="20250831120000 +0700" stop="20250831130000 +0700" channel="htv9">
+    <title>Thời sự trưa</title>
+    <desc>Bản tin thời sự buổi trưa.</desc>
+  </programme>
+  <programme start="20250831130000 +0700" stop="20250831143000 +0700" channel="htv9">
+    <title>Phim Việt Nam</title>
+    <desc>Phim truyện Việt Nam đặc sắc.</desc>
+  </programme>
+
+  <!-- VTC1 -->
+  <channel id="vtc1">
+    <display-name>VTC1</display-name>
+  </channel>
+  <programme start="20250831140000 +0700" stop="20250831150000 +0700" channel="vtc1">
+    <title>Thời sự</title>
+    <desc>Cập nhật tin tức trong nước và quốc tế.</desc>
+  </programme>
+  <programme start="20250831150000 +0700" stop="20250831160000 +0700" channel="vtc1">
+    <title>Phim truyện</title>
+    <desc>Bộ phim nước ngoài đặc sắc.</desc>
+  </programme>
+
+</tv>
