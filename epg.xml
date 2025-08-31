@@ -1,69 +1,139 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="Custom-EPG">
+<tv generator-info-name="Fake-EPG">
 
-  <!-- VTV1 -->
-  <channel id="vtv1">
-    <display-name>VTV1</display-name>
+  <!-- THVL1 -->
+  <channel id="thvl1">
+    <display-name>THVL1 HD</display-name>
   </channel>
-  <programme start="20250831060000 +0700" stop="20250831070000 +0700" channel="vtv1">
-    <title>Thời sự sáng</title>
-    <desc>Bản tin Thời sự buổi sáng.</desc>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="thvl1">
+    <title>THVL1 Live</title>
+    <desc>Phát sóng trực tiếp THVL1</desc>
   </programme>
-  <programme start="20250831070000 +0700" stop="20250831080000 +0700" channel="vtv1">
-    <title>Phim truyện</title>
-    <desc>Phim Việt Nam - Tập 15.</desc>
+
+  <!-- THVL2 -->
+  <channel id="thvl2">
+    <display-name>THVL2 HD</display-name>
+  </channel>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="thvl2">
+    <title>THVL2 Live</title>
+    <desc>Phát sóng trực tiếp THVL2</desc>
   </programme>
 
   <!-- VTV3 -->
   <channel id="vtv3">
     <display-name>VTV3</display-name>
   </channel>
-  <programme start="20250831080000 +0700" stop="20250831090000 +0700" channel="vtv3">
-    <title>360° Thể thao</title>
-    <desc>Tin tức thể thao tổng hợp.</desc>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv3">
+    <title>VTV3 Live</title>
+    <desc>Phát sóng trực tiếp VTV3</desc>
   </programme>
-  <programme start="20250831090000 +0700" stop="20250831103000 +0700" channel="vtv3">
-    <title>Phim truyện Hàn Quốc</title>
-    <desc>Bộ phim tâm lý tình cảm Hàn Quốc.</desc>
+
+  <!-- VTV4 -->
+  <channel id="vtv4">
+    <display-name>VTV4</display-name>
+  </channel>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv4">
+    <title>VTV4 Live</title>
+    <desc>Phát sóng trực tiếp VTV4</desc>
+  </programme>
+
+  <!-- VTV5 -->
+  <channel id="vtv5">
+    <display-name>VTV5</display-name>
+  </channel>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv5">
+    <title>VTV5 Live</title>
+    <desc>Phát sóng trực tiếp VTV5</desc>
+  </programme>
+
+  <!-- VTV6 -->
+  <channel id="vtv6">
+    <display-name>VTV6</display-name>
+  </channel>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv6">
+    <title>VTV6 Live</title>
+    <desc>Phát sóng trực tiếp VTV6</desc>
   </programme>
 
   <!-- HTV7 -->
   <channel id="htv7">
-    <display-name>HTV7</display-name>
+    <display-name>HTV7 HD</display-name>
   </channel>
-  <programme start="20250831100000 +0700" stop="20250831113000 +0700" channel="htv7">
-    <title>Show truyền hình</title>
-    <desc>Chương trình giải trí hấp dẫn.</desc>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="htv7">
+    <title>HTV7 Live</title>
+    <desc>Phát sóng trực tiếp HTV7</desc>
   </programme>
-  <programme start="20250831113000 +0700" stop="20250831120000 +0700" channel="htv7">
-    <title>Phim truyện Trung Quốc</title>
-    <desc>Bộ phim cổ trang Trung Quốc.</desc>
+
+  <!-- VTV8 -->
+  <channel id="vtv8">
+    <display-name>VTV8</display-name>
+  </channel>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv8">
+    <title>VTV8 Live</title>
+    <desc>Phát sóng trực tiếp VTV8</desc>
   </programme>
 
   <!-- HTV9 -->
   <channel id="htv9">
-    <display-name>HTV9</display-name>
+    <display-name>HTV9 HD</display-name>
   </channel>
-  <programme start="20250831120000 +0700" stop="20250831130000 +0700" channel="htv9">
-    <title>Thời sự trưa</title>
-    <desc>Bản tin thời sự buổi trưa.</desc>
-  </programme>
-  <programme start="20250831130000 +0700" stop="20250831143000 +0700" channel="htv9">
-    <title>Phim Việt Nam</title>
-    <desc>Phim truyện Việt Nam đặc sắc.</desc>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="htv9">
+    <title>HTV9 Live</title>
+    <desc>Phát sóng trực tiếp HTV9</desc>
   </programme>
 
-  <!-- VTC1 -->
-  <channel id="vtc1">
-    <display-name>VTC1</display-name>
+  <!-- VTV9 -->
+  <channel id="vtv9">
+    <display-name>VTV9</display-name>
   </channel>
-  <programme start="20250831140000 +0700" stop="20250831150000 +0700" channel="vtc1">
-    <title>Thời sự</title>
-    <desc>Cập nhật tin tức trong nước và quốc tế.</desc>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv9">
+    <title>VTV9 Live</title>
+    <desc>Phát sóng trực tiếp VTV9</desc>
   </programme>
-  <programme start="20250831150000 +0700" stop="20250831160000 +0700" channel="vtc1">
-    <title>Phim truyện</title>
-    <desc>Bộ phim nước ngoài đặc sắc.</desc>
+
+  <!-- VTV1 -->
+  <channel id="vtv1">
+    <display-name>VTV1</display-name>
+  </channel>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv1">
+    <title>VTV1 Live</title>
+    <desc>Phát sóng trực tiếp VTV1</desc>
+  </programme>
+
+  <!-- VTV2 -->
+  <channel id="vtv2">
+    <display-name>VTV2</display-name>
+  </channel>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv2">
+    <title>VTV2 Live</title>
+    <desc>Phát sóng trực tiếp VTV2</desc>
+  </programme>
+
+  <!-- VTV7HD -->
+  <channel id="vtv7hd">
+    <display-name>VTV7</display-name>
+  </channel>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv7hd">
+    <title>VTV7 Live</title>
+    <desc>Phát sóng trực tiếp VTV7</desc>
+  </programme>
+
+  <!-- VTV5 Tây Nam Bộ -->
+  <channel id="vtv5hdtnb">
+    <display-name>VTV5 Tây Nam Bộ</display-name>
+  </channel>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv5hdtnb">
+    <title>VTV5 Tây Nam Bộ Live</title>
+    <desc>Phát sóng trực tiếp VTV5 Tây Nam Bộ</desc>
+  </programme>
+
+  <!-- VTV5 Tây Nguyên -->
+  <channel id="vtv5hdtn">
+    <display-name>VTV5 Tây Nguyên</display-name>
+  </channel>
+  <programme start="20250101000000 +0700" stop="20991231235959 +0700" channel="vtv5hdtn">
+    <title>VTV5 Tây Nguyên Live</title>
+    <desc>Phát sóng trực tiếp VTV5 Tây Nguyên</desc>
   </programme>
 
 </tv>
